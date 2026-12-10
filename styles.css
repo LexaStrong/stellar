@@ -349,11 +349,22 @@ body.theme-dark .theme-toggle .icon-sun {
   font-size: 0.98rem;
   font-weight: 500;
   color: var(--ink-muted);
-  display: inline-flex;
+  display: flex;
   align-items: center;
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.5rem;
+}
+
+.hero-direct-links {
+  margin-top: 0.45rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.55rem;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
 }
 
 .hero-phone-link {
@@ -1033,7 +1044,7 @@ body.theme-dark .ring-3 {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top;
+  object-position: center 12%;
 }
 
 .about-pills-cluster {
@@ -1090,13 +1101,18 @@ body.theme-dark .ring-3 {
 .about-contact-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 1.5rem 2.5rem;
+  gap: 1.25rem 2rem;
   padding: 1rem 1.25rem;
   border-radius: 16px;
   background-color: #211b16;
   border: 1px solid var(--border-dark);
   margin-bottom: 1.85rem;
-  max-width: 460px;
+  max-width: 540px;
+}
+
+.meta-sep {
+  color: #7c7469;
+  margin: 0 0.25rem;
 }
 
 .meta-label {

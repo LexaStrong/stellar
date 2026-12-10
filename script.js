@@ -6,31 +6,33 @@
 (function () {
   "use strict";
 
-  const PHONE_NUMBER = "0257668700";
+  const PRIMARY_PHONE = "0257668700";
+  const SECONDARY_PHONE = "0204807190";
+  const EMAIL_ADDRESS = "Raystellar4@gmail.com";
 
   const PROJECT_DETAILS = {
     makola: {
       title: "Makola Market Online",
-      category: "E-Commerce Platform • Accra, Ghana",
-      stack: ["Next.js", "Node.js", "Paystack", "Mobile Money"],
+      category: "E-Commerce Platform & UI/UX • Accra, Ghana",
+      stack: ["Next.js", "UI/UX Design", "Node.js", "Paystack"],
       summary:
-        "Built a high-throughput multi-vendor storefront tailored for Accra merchants, featuring instant MTN/Telecel Mobile Money checkout, vendor payout dashboards, and offline-resilient product browsing.",
+        "Designed the full mobile-first UI/UX system and built a high-throughput multi-vendor storefront tailored for Accra merchants, featuring instant MTN/Telecel Mobile Money checkout and vendor analytics.",
       metrics: "2.1x faster mobile checkout • 99.95% uptime • 140+ active vendors"
     },
     voltpay: {
-      title: "VoltPay Ledger Portal",
-      category: "SaaS Dashboard & APIs",
-      stack: ["React", "TypeScript", "PostgreSQL", "REST API"],
+      title: "VoltPay Brand & Ledger UI",
+      category: "Brand Graphics & UI/UX Dashboard",
+      stack: ["Figma", "Graphics Design", "React", "TypeScript"],
       summary:
-        "Engineered a role-based financial reconciliation portal with automated invoice tracking, CSV/PDF exports, webhook audit logs, and real-time settlement charts.",
+        "Crafted the complete visual identity, campaign graphics, and role-based financial reconciliation dashboard with automated invoice tracking and real-time settlement charts.",
       metrics: "Sub-350ms dashboard queries • 45+ SME finance teams onboarded"
     },
     osuhub: {
       title: "Osu Creative Hub",
-      category: "Web App & Booking Engine",
-      stack: ["Vanilla JS", "Modern CSS", "Node.js", "Cloud Hosting"],
+      category: "Web App, UI/UX & Event Graphics",
+      stack: ["JavaScript", "UI Design", "Brand Graphics", "REST API"],
       summary:
-        "Designed and developed an interactive studio reservation platform for photographers and creators in Osu, Accra, complete with live calendar availability and automated SMS reminders.",
+        "Designed event poster campaigns and engineered an interactive studio reservation platform for photographers and creators in Osu, Accra, with live calendar availability.",
       metrics: "98 Lighthouse Performance • 3x increase in online bookings"
     }
   };
@@ -148,15 +150,15 @@
     });
   });
 
-  // Copy Phone Number Helper
-  const copyPhone = async (buttonEl) => {
+  // Copy Contact Info Helper
+  const copyText = async (buttonEl, value) => {
     const label = buttonEl.querySelector(".copy-label") || buttonEl;
     const original = label.textContent;
     try {
-      await navigator.clipboard.writeText(PHONE_NUMBER);
-      label.textContent = "Copied 0257668700!";
+      await navigator.clipboard.writeText(value);
+      label.textContent = `Copied ${value}!`;
     } catch {
-      label.textContent = PHONE_NUMBER;
+      label.textContent = value;
     }
     setTimeout(() => {
       label.textContent = original;
@@ -164,7 +166,7 @@
   };
 
   document.querySelectorAll(".copy-phone-btn").forEach((btn) => {
-    btn.addEventListener("click", () => copyPhone(btn));
+    btn.addEventListener("click", () => copyText(btn, btn.dataset.copy || PRIMARY_PHONE));
   });
 
   // Modal System (Hire Me / Let's Talk & Project Case Studies)
@@ -209,37 +211,52 @@
     const subtitle = document.createElement("p");
     subtitle.className = "modal-subtitle";
     subtitle.textContent =
-      "Web Developer based in Accra, Ghana. Reach out directly by phone or send a quick project brief below.";
+      "Web Developer, Graphics & UI/UX Designer based in Accra, Ghana. Reach out directly by phone, email, or send a quick project brief below.";
 
     const contactCard = document.createElement("div");
     contactCard.className = "modal-contact-card";
 
-    const phoneWrap = document.createElement("div");
-    const phoneLabel = document.createElement("div");
-    phoneLabel.style.fontSize = "0.75rem";
-    phoneLabel.style.color = "#bcb5aa";
-    phoneLabel.textContent = "Direct Call / WhatsApp (Accra, Ghana)";
-    const phoneStrong = document.createElement("strong");
-    phoneStrong.textContent = PHONE_NUMBER;
-    phoneWrap.append(phoneLabel, phoneStrong);
+    const infoWrap = document.createElement("div");
+    const infoLabel = document.createElement("div");
+    infoLabel.style.fontSize = "0.75rem";
+    infoLabel.style.color = "#bcb5aa";
+    infoLabel.textContent = "Direct Contacts & Email (Accra, Ghana)";
+
+    const phoneLine = document.createElement("div");
+    phoneLine.style.marginTop = "0.2rem";
+    const strongPhones = document.createElement("strong");
+    strongPhones.textContent = `${PRIMARY_PHONE} / ${SECONDARY_PHONE}`;
+    phoneLine.appendChild(strongPhones);
+
+    const emailLine = document.createElement("div");
+    emailLine.style.fontSize = "0.86rem";
+    emailLine.style.marginTop = "0.2rem";
+    const emailLink = document.createElement("a");
+    emailLink.href = `mailto:${EMAIL_ADDRESS}`;
+    emailLink.textContent = EMAIL_ADDRESS;
+    emailLink.style.color = "#ffffff";
+    emailLink.style.textDecoration = "underline";
+    emailLine.appendChild(emailLink);
+
+    infoWrap.append(infoLabel, phoneLine, emailLine);
 
     const cardActions = document.createElement("div");
     cardActions.style.display = "flex";
-    cardActions.style.gap = "0.5rem";
+    cardActions.style.flexWrap = "wrap";
+    cardActions.style.gap = "0.45rem";
 
     const callLink = document.createElement("a");
-    callLink.href = `tel:${PHONE_NUMBER}`;
+    callLink.href = `tel:${PRIMARY_PHONE}`;
     callLink.className = "modal-btn-primary";
     callLink.textContent = "Call Now";
 
-    const copyBtn = document.createElement("button");
-    copyBtn.type = "button";
-    copyBtn.className = "modal-btn-secondary";
-    copyBtn.textContent = "Copy";
-    copyBtn.addEventListener("click", () => copyPhone(copyBtn));
+    const mailBtn = document.createElement("a");
+    mailBtn.href = `mailto:${EMAIL_ADDRESS}`;
+    mailBtn.className = "modal-btn-secondary";
+    mailBtn.textContent = "Email";
 
-    cardActions.append(callLink, copyBtn);
-    contactCard.append(phoneWrap, cardActions);
+    cardActions.append(callLink, mailBtn);
+    contactCard.append(infoWrap, cardActions);
 
     const form = document.createElement("form");
     form.className = "contact-form";
@@ -255,7 +272,7 @@
       </label>
       <label>
         <span>Project Details</span>
-        <textarea name="message" rows="3" placeholder="Website, web app, or dashboard scope..." required></textarea>
+        <textarea name="message" rows="3" placeholder="Website, UI/UX design, or graphic design scope..." required></textarea>
       </label>
       <button type="submit" class="btn-submit-form">Send Inquiry →</button>
       <p class="form-status" aria-live="polite"></p>
@@ -266,7 +283,7 @@
       const status = form.querySelector(".form-status");
       const nameVal = form.elements.name.value.trim();
       if (status) {
-        status.textContent = `Thanks ${nameVal}! Your note is ready — for fastest response call ${PHONE_NUMBER}.`;
+        status.textContent = `Thanks ${nameVal}! Reach Stella directly at ${EMAIL_ADDRESS} or call ${PRIMARY_PHONE} / ${SECONDARY_PHONE}.`;
       }
       form.reset();
     });
@@ -341,23 +358,27 @@
     downloadCvBtn.addEventListener("click", () => {
       const cvText = [
         "STELLA RAY CHI",
-        "Web Developer | Accra, Ghana",
-        `Direct Contact: ${PHONE_NUMBER}`,
+        "Web Developer | Graphics Designer | UI/UX Designer",
+        "Location: Accra, Ghana",
+        `Contacts: ${PRIMARY_PHONE} / ${SECONDARY_PHONE}`,
+        `Email: ${EMAIL_ADDRESS}`,
         "==================================================",
         "",
         "SUMMARY",
-        "Award-winning full-stack web developer based in Accra, Ghana, with 350+ client reviews (4.9/5).",
-        "Specialized in fast, accessible websites, React/Next.js interfaces, REST APIs, and Mobile Money e-commerce.",
+        "Award-winning web developer, graphics designer, and UI/UX designer based in Accra, Ghana,",
+        "with 350+ client reviews (4.9/5). Focused on combining cohesive brand graphics, intuitive",
+        "user interfaces, and high-performance full-stack web engineering.",
         "",
         "CORE SKILLS",
-        "- Frontend: HTML5, Modern CSS3, JavaScript (ES6+), TypeScript, React, Next.js",
-        "- Backend: Node.js, Express, PostgreSQL, REST & GraphQL APIs",
-        "- Commerce & Ops: Paystack, Mobile Money integration, Core Web Vitals, SEO, Cloud CI/CD",
+        "- Web Development: HTML5, Modern CSS3, JavaScript (ES6+), TypeScript, React, Next.js, Node.js",
+        "- UI/UX Design: User Flows, Wireframing, Interactive Prototyping, Figma Design Systems",
+        "- Graphics Design: Brand Identity, Logos, Social Media Campaigns, Flyers & Marketing Collateral",
+        "- Commerce & Ops: Paystack, Mobile Money integration, Core Web Vitals, Technical SEO",
         "",
         "SELECTED PROJECTS",
-        "- Makola Market Online: Multi-vendor Ghanaian e-commerce platform",
-        "- VoltPay Ledger Portal: SME financial dashboard & settlement system",
-        "- Osu Creative Hub: Studio reservation & calendar booking web app"
+        "- Makola Market Online: Multi-vendor Ghanaian e-commerce platform & UI/UX system",
+        "- VoltPay Brand & Ledger UI: Complete brand graphics, Figma system & React dashboard",
+        "- Osu Creative Hub: Studio reservation web app & event visual campaign"
       ].join("\n");
 
       const blob = new Blob([cvText], { type: "text/plain;charset=utf-8" });
@@ -379,7 +400,7 @@
     footerContactForm.addEventListener("submit", (e) => {
       e.preventDefault();
       const name = footerContactForm.elements.name.value.trim();
-      footerFormStatus.textContent = `Message received, ${name}! Stella will follow up shortly — or call ${PHONE_NUMBER} directly.`;
+      footerFormStatus.textContent = `Message received, ${name}! Reach Stella directly via ${EMAIL_ADDRESS} or ${PRIMARY_PHONE} / ${SECONDARY_PHONE}.`;
       footerContactForm.reset();
     });
   }
