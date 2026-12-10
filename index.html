@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stella Ray Chi — Web Developer in Accra, Ghana</title>
+  <meta
+    name="description"
+    content="Portfolio of Stella Ray Chi, an award-winning Web Developer based in Accra, Ghana. Contact: 0257668700."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Floating Navigation -->
+  <header class="site-header" id="top">
+    <div class="container">
+      <nav class="navbar" aria-label="Primary Navigation">
+        <a href="#home" class="brand" aria-label="Stella Ray Chi Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+              <path d="M8 7L3 12L8 17" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M16 7L21 12L16 17" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M13.5 5L10.5 19" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand-name">Stella.</span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#blogs" class="nav-link">Blogs</a></li>
+          <li><a href="#about" class="nav-link">About Me</a></li>
+          <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle color contrast mode"
+            title="Toggle theme"
+          >
+            <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+            </svg>
+          </button>
+
+          <button type="button" class="btn-lets-talk open-contact-modal">
+            Let's Talk
+          </button>
+
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobileMenuBtn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="navLinks"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+      <div class="container hero-container">
+        <!-- Top Centered Intro -->
+        <div class="hero-intro">
+          <div class="award-pill">
+            <span class="award-icon" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2l2.4 5.2 5.6.8-4 4 1 5.6-5-2.7-5 2.7 1-5.6-4-4 5.6-.8L12 2z" />
+              </svg>
+            </span>
+            <span>Award-Winning Web Developer</span>
+          </div>
+
+          <h1 class="hero-title">
+            I'm
+            <span class="hero-name">
+              Stella Ray Chi
+              <span class="sparkle-burst" aria-hidden="true">
+                <i></i><i></i><i></i>
+              </span>
+            </span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Web Developer based in Accra, Ghana
+            <span class="subtitle-dot" aria-hidden="true">•</span>
+            <a href="tel:0257668700" class="hero-phone-link">0257668700</a>
+          </p>
+
+          <!-- Circular Scalloped Hire Me Stamp -->
+          <button
+            type="button"
+            class="hire-stamp open-contact-modal"
+            aria-label="Hire Stella Ray Chi"
+          >
+            <svg class="stamp-ring" viewBox="0 0 120 120" width="94" height="94" aria-hidden="true">
+              <defs>
+                <path id="hireCirclePath" d="M 60, 60 m -40, 0 a 40,40 0 1,1 80,0 a 40,40 0 1,1 -80,0" />
+              </defs>
+              <circle cx="60" cy="60" r="54" class="stamp-scallop" />
+              <text class="stamp-text">
+                <textPath href="#hireCirclePath" startOffset="0%">
+                  HIRE ME • HIRE ME • HIRE ME •
+                </textPath>
+              </text>
+            </svg>
+            <span class="stamp-center" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </span>
+          </button>
+        </div>
+
+        <!-- Hero Showcase Grid -->
+        <div class="hero-stage">
+          <!-- Left Floating Info -->
+          <div class="hero-side hero-side-left">
+            <div class="social-block">
+              <span class="side-label">Follow Me On</span>
+              <div class="social-row">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="GitHub">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C6.48 2 2 6.58 2 12.22c0 4.5 2.87 8.32 6.84 9.67.5.1.68-.22.68-.48 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.9 1.56 2.35 1.11 2.92.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.14-4.55-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.48A10.22 10.22 0 0 0 22 12.22C22 6.58 17.52 2 12 2z" />
+                  </svg>
+                </a>
+                <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="X Twitter">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                  </svg>
+                </a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="LinkedIn">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.07 12.11 17.07 13.6V19.5H20.44V13.02Z" />
+                  </svg>
+                </a>
+                <a href="tel:0257668700" class="social-circle" aria-label="Call 0257668700" title="Call 0257668700">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <div class="reviews-block">
+              <div class="avatar-stack" aria-hidden="true">
+                <span class="avatar-chip avatar-1">KA</span>
+                <span class="avatar-chip avatar-2">AM</span>
+                <span class="avatar-chip avatar-3">EO</span>
+                <span class="avatar-chip avatar-4">NB</span>
+              </div>
+              <p class="reviews-score">
+                <span class="text-amber">350+ Reviews</span> <strong>(4.9 of 5)</strong>
+              </p>
+              <p class="reviews-caption">Reviews from Valued Clients</p>
+            </div>
+          </div>
+
+          <!-- Center Portrait & Concentric Rings -->
+          <div class="hero-center">
+            <div class="portrait-backdrop" aria-hidden="true">
+              <span class="ring ring-1"></span>
+              <span class="ring ring-2"></span>
+              <span class="ring ring-3"></span>
+            </div>
+
+            <div class="hero-portrait-wrap">
+              <img
+                src="assets/stella-hero.png"
+                alt="Stella Ray Chi — Web Developer in Accra, Ghana"
+                class="hero-portrait"
+              />
+            </div>
+
+            <div class="hero-cta-pill">
+              <a href="#projects" class="cta-pill-primary">
+                <span>Portfolio</span>
+                <span class="cta-circle-icon" aria-hidden="true">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </span>
+              </a>
+              <button type="button" class="cta-pill-secondary open-contact-modal">
+                Hire Me
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Floating Quote & Skill Tags -->
+          <div class="hero-side hero-side-right">
+            <div class="quote-block">
+              <span class="quote-marks" aria-hidden="true">“</span>
+              <p class="quote-text">
+                Highly Professional Web Developer with Great Technical Craft!
+              </p>
+            </div>
+
+            <div class="hero-tags-cluster">
+              <div class="tag-row">
+                <span class="skill-pill pill-light">React &amp; Next.js</span>
+                <span class="skill-pill pill-amber">Full-Stack</span>
+              </div>
+              <div class="tag-row">
+                <span class="skill-plus" aria-hidden="true">+</span>
+                <span class="skill-pill pill-dark">Web Apps</span>
+              </div>
+              <div class="tag-row">
+                <span class="skill-pill pill-dark">REST APIs</span>
+                <span class="skill-pill pill-amber">UI Systems</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-Width Ticker Bar -->
+    <div class="marquee-strip" aria-label="Core Specialties">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Frontend Engineering</span>
+          <span class="marquee-star" aria-hidden="true">✦</span>
+          <span>Full-Stack Web Apps</span>
+          <span class="marquee-star" aria-hidden="true">✦</span>
+          <span>Website Development</span>
+          <span class="marquee-star" aria-hidden="true">✦</span>
+          <span>API Architecture</span>
+          <span class="marquee-star" aria-hidden="true">✦</span>
+          <span>E-Commerce Solutions</span>
+          <span class="marquee-star" aria-hidden="true">✦</span>
+          <span>Accra, Ghana</span>
+          <span class="marquee-star" aria-hidden="true">✦</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>Frontend Engineering</span>
+          <span class="marquee-star">✦</span>
+          <span>Full-Stack Web Apps</span>
+          <span class="marquee-star">✦</span>
+          <span>Website Development</span>
+          <span class="marquee-star">✦</span>
+          <span>API Architecture</span>
+          <span class="marquee-star">✦</span>
+          <span>E-Commerce Solutions</span>
+          <span class="marquee-star">✦</span>
+          <span>Accra, Ghana</span>
+          <span class="marquee-star">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <div class="eyebrow">
+              <span class="eyebrow-mark" aria-hidden="true">
+                <i class="dot-dark"></i>
+                <i class="dot-amber"></i>
+              </span>
+              <span>My Services</span>
+            </div>
+            <h2 class="section-title">
+              How I Bring
+              <span class="title-accent">
+                Ideas to Life
+                <span class="sparkle-burst small" aria-hidden="true">
+                  <i></i><i></i><i></i>
+                </span>
+              </span>
+            </h2>
+          </div>
+
+          <button type="button" class="pill-action-btn" id="toggleAllServicesBtn">
+            <span class="pill-action-label">View All Services</span>
+            <span class="pill-action-circle" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </span>
+          </button>
+        </div>
+
+        <div class="services-list" id="servicesList">
+          <!-- Service 01 -->
+          <article class="service-card" data-service-id="01">
+            <button
+              type="button"
+              class="service-trigger"
+              aria-expanded="false"
+              aria-controls="service-panel-01"
+            >
+              <span class="service-step">01.</span>
+              <span class="service-main">
+                <span class="service-title">Frontend Engineering</span>
+              </span>
+              <span class="service-arrow" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17L17 7M9 7h8v8" />
+                </svg>
+              </span>
+            </button>
+            <div class="service-details" id="service-panel-01" hidden>
+              <div class="service-tags">
+                <span>React &amp; Next.js</span>
+                <span>TypeScript</span>
+                <span>Modern CSS &amp; Animations</span>
+                <span>Accessible UI</span>
+              </div>
+              <p class="service-desc">
+                Crafting crisp, interactive interfaces with semantic HTML, scalable component systems, and silky 60fps transitions across desktop and mobile viewports.
+              </p>
+            </div>
+          </article>
+
+          <!-- Service 02 (Active by default matching reference) -->
+          <article class="service-card is-active" data-service-id="02">
+            <button
+              type="button"
+              class="service-trigger"
+              aria-expanded="true"
+              aria-controls="service-panel-02"
+            >
+              <span class="service-step">02.</span>
+              <span class="service-main">
+                <span class="service-title">Website Development</span>
+              </span>
+              <span class="service-arrow" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17L17 7M9 7h8v8" />
+                </svg>
+              </span>
+            </button>
+            <div class="service-details" id="service-panel-02">
+              <div class="service-tags">
+                <span>Landing Page Development</span>
+                <span>Responsive Web Apps</span>
+                <span>E-Commerce &amp; Mobile Money</span>
+                <span>Custom Web Architecture</span>
+              </div>
+              <p class="service-desc">
+                Building modern, fast-loading websites focused on seamless user experiences, reliability, and measurable business growth for brands in Accra and beyond.
+              </p>
+            </div>
+          </article>
+
+          <!-- Service 03 -->
+          <article class="service-card" data-service-id="03">
+            <button
+              type="button"
+              class="service-trigger"
+              aria-expanded="false"
+              aria-controls="service-panel-03"
+            >
+              <span class="service-step">03.</span>
+              <span class="service-main">
+                <span class="service-title">Full-Stack Application</span>
+              </span>
+              <span class="service-arrow" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17L17 7M9 7h8v8" />
+                </svg>
+              </span>
+            </button>
+            <div class="service-details" id="service-panel-03" hidden>
+              <div class="service-tags">
+                <span>Node.js &amp; Express</span>
+                <span>PostgreSQL &amp; MongoDB</span>
+                <span>Authentication</span>
+                <span>Payment Gateways</span>
+              </div>
+              <p class="service-desc">
+                End-to-end web software engineered from database schema to frontend deployment, complete with secure APIs and Paystack/Mobile Money integrations.
+              </p>
+            </div>
+          </article>
+
+          <!-- Service 04 -->
+          <article class="service-card" data-service-id="04">
+            <button
+              type="button"
+              class="service-trigger"
+              aria-expanded="false"
+              aria-controls="service-panel-04"
+            >
+              <span class="service-step">04.</span>
+              <span class="service-main">
+                <span class="service-title">SaaS &amp; Dashboard Build</span>
+              </span>
+              <span class="service-arrow" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17L17 7M9 7h8v8" />
+                </svg>
+              </span>
+            </button>
+            <div class="service-details" id="service-panel-04" hidden>
+              <div class="service-tags">
+                <span>Analytics Portals</span>
+                <span>Role-Based Access</span>
+                <span>Real-Time Updates</span>
+                <span>Data Visualization</span>
+              </div>
+              <p class="service-desc">
+                Designing and engineering clean admin portals, fintech dashboards, and internal tools that turn complex operational data into clear daily workflows.
+              </p>
+            </div>
+          </article>
+
+          <!-- Service 05 -->
+          <article class="service-card" data-service-id="05">
+            <button
+              type="button"
+              class="service-trigger"
+              aria-expanded="false"
+              aria-controls="service-panel-05"
+            >
+              <span class="service-step">05.</span>
+              <span class="service-main">
+                <span class="service-title">Speed, SEO &amp; Cloud Ops</span>
+              </span>
+              <span class="service-arrow" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17L17 7M9 7h8v8" />
+                </svg>
+              </span>
+            </button>
+            <div class="service-details" id="service-panel-05" hidden>
+              <div class="service-tags">
+                <span>Core Web Vitals</span>
+                <span>Technical SEO</span>
+                <span>CI/CD Pipelines</span>
+                <span>Cloud Hosting</span>
+              </div>
+              <p class="service-desc">
+                Optimizing bundle sizes, caching strategies, structured metadata, and automated cloud deployments so your site ranks higher and loads fast everywhere.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section (Dark Theme Block matching screenshot) -->
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="about-amber-card">
+            <img
+              src="assets/stella-about.jpg"
+              alt="Stella Ray Chi smiling and pointing toward her bio"
+              class="about-portrait"
+            />
+          </div>
+
+          <!-- Tilted Floating Skill Pills -->
+          <div class="about-pills-cluster" aria-hidden="true">
+            <span class="about-pill dark rot-neg-1">Web Applications</span>
+            <span class="about-pill dark rot-pos-1">Frontend Dev</span>
+            <span class="about-pill amber rot-pos-2">Website Dev</span>
+            <span class="about-pill amber rot-neg-2">Design Systems</span>
+            <span class="about-pill dark rot-neg-1">REST APIs</span>
+            <span class="about-pill dark rot-pos-1">Dashboards</span>
+            <span class="about-pill amber rot-zero">Cloud Deployment</span>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <div class="eyebrow eyebrow-dark">
+            <span class="eyebrow-mark" aria-hidden="true">
+              <i class="dot-white"></i>
+              <i class="dot-amber"></i>
+            </span>
+            <span>About Me</span>
+          </div>
+
+          <h2 class="about-title">
+            Who is
+            <span class="title-accent">
+              Stella Ray Chi?
+              <span class="sparkle-burst small light" aria-hidden="true">
+                <i></i><i></i><i></i>
+              </span>
+            </span>
+          </h2>
+
+          <p class="about-bio">
+            Hey there, I'm Stella Ray Chi — a web developer based in Accra, Ghana, passionate about building fast, intuitive, and reliable digital products that blend clean aesthetics with rock-solid engineering.
+          </p>
+
+          <div class="about-contact-meta">
+            <div class="meta-item">
+              <span class="meta-label">Location</span>
+              <span class="meta-value">Accra, Ghana</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Direct Contact</span>
+              <a href="tel:0257668700" class="meta-value meta-link">0257668700</a>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <button type="button" class="pill-action-btn dark-surface" id="downloadCvBtn">
+              <span class="pill-action-label">Download CV</span>
+              <span class="pill-action-circle" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </span>
+            </button>
+
+            <span class="signature">Stella Ray Chi</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <div class="eyebrow">
+              <span class="eyebrow-mark" aria-hidden="true">
+                <i class="dot-dark"></i>
+                <i class="dot-amber"></i>
+              </span>
+              <span>Selected Work</span>
+            </div>
+            <h2 class="section-title">
+              Recent <span class="title-accent">Projects</span>
+            </h2>
+          </div>
+
+          <div class="project-filters" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="web-app">Web Apps</button>
+            <button type="button" class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+            <button type="button" class="filter-btn" data-filter="saas">SaaS &amp; APIs</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card" data-category="ecommerce">
+            <div class="project-thumb thumb-amber">
+              <span class="project-tag">E-Commerce • Accra</span>
+              <div class="mock-browser">
+                <div class="mock-dots"><i></i><i></i><i></i></div>
+                <div class="mock-screen">
+                  <div class="mock-bar w-60"></div>
+                  <div class="mock-cards">
+                    <div class="mock-box"></div>
+                    <div class="mock-box"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Makola Market Online</h3>
+              <p>Multi-vendor Ghanaian commerce platform with instant Mobile Money checkout, live inventory sync, and merchant analytics.</p>
+              <div class="project-footer">
+                <span class="stack-badges">Next.js • Node • Paystack</span>
+                <button type="button" class="project-inspect-btn" data-project="makola">View Case</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="saas">
+            <div class="project-thumb thumb-dark">
+              <span class="project-tag">SaaS Dashboard</span>
+              <div class="mock-browser dark">
+                <div class="mock-dots"><i></i><i></i><i></i></div>
+                <div class="mock-screen">
+                  <div class="mock-bar amber w-40"></div>
+                  <div class="mock-chart">
+                    <span style="height: 45%"></span>
+                    <span style="height: 75%"></span>
+                    <span style="height: 55%"></span>
+                    <span style="height: 92%"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>VoltPay Ledger Portal</h3>
+              <p>Real-time settlement and reconciliation portal built for West African SMEs to track invoices, payouts, and team permissions.</p>
+              <div class="project-footer">
+                <span class="stack-badges">React • TypeScript • PostgreSQL</span>
+                <button type="button" class="project-inspect-btn" data-project="voltpay">View Case</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web-app">
+            <div class="project-thumb thumb-cream">
+              <span class="project-tag">Web App • Booking</span>
+              <div class="mock-browser">
+                <div class="mock-dots"><i></i><i></i><i></i></div>
+                <div class="mock-screen">
+                  <div class="mock-bar w-75"></div>
+                  <div class="mock-bar muted w-50"></div>
+                  <div class="mock-pill"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Osu Creative Hub</h3>
+              <p>Interactive studio booking and event scheduling web application with calendar sync, automated SMS alerts, and sub-second page loads.</p>
+              <div class="project-footer">
+                <span class="stack-badges">JavaScript • REST API • Cloud</span>
+                <button type="button" class="project-inspect-btn" data-project="osuhub">View Case</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <div class="eyebrow">
+              <span class="eyebrow-mark" aria-hidden="true">
+                <i class="dot-dark"></i>
+                <i class="dot-amber"></i>
+              </span>
+              <span>Client Feedback</span>
+            </div>
+            <h2 class="section-title">
+              Trusted by <span class="title-accent">Founders &amp; Teams</span>
+            </h2>
+          </div>
+
+          <div class="rating-summary-pill">
+            <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <span><strong>4.9 / 5</strong> from 350+ Reviews</span>
+          </div>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card">
+            <p class="testimonial-quote">
+              “Stella rebuilt our storefront from scratch in three weeks. Checkout speed doubled and our Accra customers love how effortless it feels on mobile.”
+            </p>
+            <footer class="testimonial-author">
+              <span class="author-badge">KA</span>
+              <div>
+                <strong>Kwame Boateng</strong>
+                <span>Founder, Kente &amp; Co. Accra</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card featured">
+            <p class="testimonial-quote">
+              “Working with Stella Ray Chi was seamless. She translated complex API requirements into a fast, intuitive dashboard ahead of schedule.”
+            </p>
+            <footer class="testimonial-author">
+              <span class="author-badge amber">AM</span>
+              <div>
+                <strong>Abena Mensah</strong>
+                <span>Product Lead, VoltPay Labs</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p class="testimonial-quote">
+              “Clear communication, meticulous code quality, and reliable post-launch support. Easily our go-to web developer in Ghana.”
+            </p>
+            <footer class="testimonial-author">
+              <span class="author-badge">EO</span>
+              <div>
+                <strong>Emmanuel Osei</strong>
+                <span>Director, Osu Creative Hub</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blogs / Notes Section -->
+    <section class="blogs-section" id="blogs">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <div class="eyebrow">
+              <span class="eyebrow-mark" aria-hidden="true">
+                <i class="dot-dark"></i>
+                <i class="dot-amber"></i>
+              </span>
+              <span>Articles &amp; Insights</span>
+            </div>
+            <h2 class="section-title">
+              Latest <span class="title-accent">Engineering Notes</span>
+            </h2>
+          </div>
+        </div>
+
+        <div class="blogs-grid">
+          <article class="blog-card">
+            <span class="blog-date">Performance • 5 min read</span>
+            <h3>Designing Sub-Second Web Apps for Mobile-First Networks</h3>
+            <p>Practical techniques for cutting JavaScript payloads, optimizing fonts, and keeping Core Web Vitals green across 3G/4G connections.</p>
+          </article>
+
+          <article class="blog-card">
+            <span class="blog-date">Architecture • 7 min read</span>
+            <h3>Reliable Mobile Money &amp; Card Checkouts on the Modern Web</h3>
+            <p>Lessons learned handling idempotent webhooks, instant receipt verification, and graceful offline retries in production.</p>
+          </article>
+
+          <article class="blog-card">
+            <span class="blog-date">CSS Craft • 4 min read</span>
+            <h3>Building Geometric Stepped Cards with Pure Modern CSS</h3>
+            <p>How to achieve crisp notched layouts, layered badges, and dark-mode contrast toggles without bloated UI frameworks.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact & Footer Section -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-cta-card">
+        <div class="footer-cta-copy">
+          <div class="eyebrow eyebrow-dark">
+            <span class="eyebrow-mark" aria-hidden="true">
+              <i class="dot-white"></i>
+              <i class="dot-amber"></i>
+            </span>
+            <span>Available for Projects</span>
+          </div>
+          <h2 class="footer-heading">
+            Let's Build Your Next <span class="text-amber">Web Experience</span>
+          </h2>
+          <p class="footer-subtext">
+            Based in <strong>Accra, Ghana</strong> — available for local collaborations and remote builds worldwide.
+          </p>
+
+          <div class="contact-chips">
+            <a href="tel:0257668700" class="contact-chip primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <span>0257668700</span>
+            </a>
+
+            <button type="button" class="contact-chip copy-phone-btn" data-phone="0257668700">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+              </svg>
+              <span class="copy-label">Copy Number</span>
+            </button>
+
+            <span class="contact-chip location-chip">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Accra, Ghana</span>
+            </span>
+          </div>
+        </div>
+
+        <form class="contact-form" id="footerContactForm">
+          <div class="form-row">
+            <label>
+              <span>Your Name</span>
+              <input type="text" name="name" placeholder="Kwame Mensah" required />
+            </label>
+            <label>
+              <span>Phone or Email</span>
+              <input type="text" name="contact" placeholder="025... or email" required />
+            </label>
+          </div>
+          <label>
+            <span>Project Brief</span>
+            <textarea name="message" rows="3" placeholder="Tell Stella about your website or web app idea..." required></textarea>
+          </label>
+          <button type="submit" class="btn-submit-form">
+            <span>Send Message</span>
+            <span aria-hidden="true">→</span>
+          </button>
+          <p class="form-status" id="footerFormStatus" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="footer-bottom">
+        <a href="#top" class="brand footer-brand">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span class="brand-name">Stella Ray Chi</span>
+        </a>
+        <p class="copyright">
+          © <span id="currentYear"></span> Stella Ray Chi • Web Developer, Accra, Ghana • Tel: <a href="tel:0257668700">0257668700</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Contact / Project Modal -->
+  <div class="modal-backdrop" id="appModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close modal">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
